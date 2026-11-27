@@ -4,3 +4,4 @@
   "sex": {"allowed": ["male", "female"]},
   "survived": {"not_null": true}
 }
+
