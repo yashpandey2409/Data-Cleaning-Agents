@@ -1,5 +1,17 @@
+
+# Core data processing
 pandas>=2.0
 numpy>=1.24
+
+# LLM integration
 requests>=2.31
+
+# Sample datasets
 seaborn>=0.13
+
+# Testing
 pytest>=8.0
+
+# Code quality
+ruff>=0.5
+
