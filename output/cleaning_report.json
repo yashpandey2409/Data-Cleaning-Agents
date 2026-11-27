@@ -1,0 +1,71 @@
+{
+  "input_shape": [
+    891,
+    15
+  ],
+  "output_shape": [
+    891,
+    14
+  ],
+  "duplicate_rows": 107,
+  "schema_violations": [],
+  "outliers_detected": {
+    "age": {
+      "outliers": 11,
+      "lower": -6.6875,
+      "upper": 64.8125
+    },
+    "sibsp": {
+      "outliers": 46,
+      "lower": -1.5,
+      "upper": 2.5
+    },
+    "fare": {
+      "outliers": 116,
+      "lower": -26.724,
+      "upper": 65.6344
+    }
+  },
+  "strategy_source": "heuristic",
+  "model": null,
+  "strategy_note": "LLM unavailable or invalid output (HTTPError: 404 Client Error: Not Found for url: http://localhost:11434/api/generate); used rule-based fallback.",
+  "rejected_llm_actions": [],
+  "strategy": {
+    "age": "median",
+    "embarked": "mode",
+    "deck": "drop_column",
+    "embark_town": "mode"
+  },
+  "execution_log": [
+    {
+      "column": "age",
+      "action": "median",
+      "missing_before": 177,
+      "missing_after": 0,
+      "detail": null
+    },
+    {
+      "column": "embarked",
+      "action": "mode",
+      "missing_before": 2,
+      "missing_after": 0,
+      "detail": null
+    },
+    {
+      "column": "deck",
+      "action": "drop_column",
+      "missing_before": 688,
+      "missing_after": null,
+      "detail": "column removed"
+    },
+    {
+      "column": "embark_town",
+      "action": "mode",
+      "missing_before": 2,
+      "missing_after": 0,
+      "detail": null
+    }
+  ],
+  "missing_values_before": 869,
+  "missing_values_after": 0
+}
